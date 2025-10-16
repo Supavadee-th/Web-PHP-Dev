@@ -1,0 +1,1370 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PHP Development</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-okaidia.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">PHP Dev</div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#course-description">Course Description</a></li>
+            <li><a href="#course-content">PHP Commands</a></li>
+        </ul>
+    </nav>
+
+    <div id="home" class="hero">
+        <img src="image/computer-program.jpg" alt="ภาพพื้นหลัง" class="hero-image" loading="lazy">
+        <div class="hero-content">
+            <h1>PHP Development</h1>
+            <a href="#course-description" class="btn">Learn Now!</a>
+        </div>
+    </div>
+
+    <section id="course-description">
+        <h2>Course Description</h2>
+        <p class="section-intro">หลักสูตรนี้ได้รับการออกแบบมาเพื่อมอบความรู้และทักษะที่จำเป็นในการเป็นนักพัฒนาเว็บไซต์ Full-Stack <br>
+            โดยใช้ภาษา PHP เป็นหลัก</p>
+
+        <div class="course-grid">
+            <div class="card">
+                <div class="icon-box">📘</div>
+                <h3>ภาพรวมของวิชา</h3>
+                <p>เรียนรู้ตั้งแต่โครงสร้างภาษา การจัดการตัวแปร การควบคุมเงื่อนไข รวมถึงการเขียนฟังก์ชันและคลาสในภาษา HTML และ PHP</p>
+            </div>
+            <div class="card">
+                <div class="icon-box">💡</div>
+                <h3>สิ่งที่ได้</h3>
+                <p>ผู้เรียนสามารถพัฒนา Web Application <br>ที่สามารถเชื่อมต่อและจัดการข้อมูลในฐานข้อมูล MySQL และการใช้งาน Bootstrap</p>
+            </div>
+            <div class="card">
+                <div class="icon-box">💻</div>
+                <h3>ทักษะที่ได้รับ</h3>
+                <p>Server-Side Scripting, Object-Oriented Programming (OOP), Database Interaction (CRUD), และ Web Security พื้นฐาน</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="parallax" style="background-image: url('image/code\ example.jpg');">
+    <h1>Program Example</h1>
+    </div>
+
+
+    <section id="course-content">
+        <h2>คำสั่งต่างๆ ในภาษา PHP</h2>
+        <p class="section-intro">ตัวอย่างโปรแกรมต่อไปนี้เป็นพื้นฐานในการประมวลผลข้อมูลในด้านต่างๆ</p>
+
+        <div class="course-grid">
+            <!-- 1.ตัวดำเนินการ (Operators) -->
+            <div class="card content-card" data-topic-id="1">
+                <div class="icon-box">➕</div>
+                <h3>ตัวดำเนินการ (Operators)</h3>
+                <p>แบ่งออกเป็น 3 ส่วนหลัก ได้แก่ ตัวดำเนินการทางคณิตศาสตร์, เพิ่ม-ลดค่า, และกำหนดค่าแบบย่อ</p>
+                <button class="btn-more-details" data-modal-target="#modal-operators">More Details</button>
+        </div>
+            
+            <!-- 2.อาร์เรย์ 2 มิติ (Two-dimensional array) -->
+            <div class="card content-card" data-topic-id="2">
+                <div class="icon-box">🔢</div>
+                <h3>อาร์เรย์ 2 มิติ (Two-dimensional Array)</h3>
+                <p>อาร์เรย์ที่เก็บค่าอาร์เรย์อื่นๆ เป็นองค์ประกอบ เปรียบเสมือนตาราง ที่มีทั้งแถว (row) <br>และคอลัมน์ (column)</p>
+                <button class="btn-more-details" data-modal-target="#modal-array2d">More Details</button>
+        </div>
+
+            <!-- 3.การสร้างและแสดงผลอาร์เรย์แบบสัมพันธ์ (Associative Array) -->
+            <div class="card content-card" data-topic-id="3">
+                <div class="icon-box">🏷️</div>
+                <h3>การสร้างและแสดงผลอาร์เรย์แบบสัมพันธ์ (Associative Array)</h3>
+                <p>ใช้สำหรับจัดเก็บข้อมูลที่มีความสัมพันธ์กัน <br>เช่น ข้อมูลนักเรียน หรือสินค้า <br>โดยใช้ key-value pairs</p>
+                <button class="btn-more-details" data-modal-target="#modal-assoc-array">More Details</button>
+        </div>
+
+            <!-- 4.อาร์เรย์หลายมิติแบบสัมพันธ์ (Multidimensional Associative Array) -->
+            <div class="card content-card" data-topic-id="4">
+                <div class="icon-box">📦</div>
+                <h3>อาร์เรย์หลายมิติ<br>แบบสัมพันธ์ (Multidimensional Associative Array)</h3>
+                <p>ใช้อาร์เรย์ซ้อนอาร์เรย์เพื่อจัดเก็บข้อมูลเป็นโครงสร้างเชิงตารางหรือฐานข้อมูลขนาดเล็ก <br>ซึ่งประกอบด้วย Key หลักและ Key ย่อย<br>หลายระดับ</p>
+                <button class="btn-more-details" data-modal-target="#modal-topic-4">More Details</button>
+        </div>
+
+            <!-- 5.การคำนวณทางคณิตศาสตร์ (Date & Unit Calculation) -->
+            <div class="card content-card" data-topic-id="5">
+                <div class="icon-box">📐</div>
+                <h3>การคำนวณทางคณิตศาสตร์ <br>(Date & Unit Calculation)</h3>
+                <p>การคำนวณหาความแตกต่างของวัน <br>(Date Difference) และการแปลงหน่วยวัด<br>น้ำหนัก/ความสูง</p>
+                <button class="btn-more-details" data-modal-target="#modal-calculation">More Details</button>
+        </div>
+
+            <!-- 6.การวน Loop ที่ไม่รู้รอบ (do...while) -->
+            <div class="card content-card" data-topic-id="6">
+            <div class="content-wrapper"> 
+                <div class="icon-box">🔄</div><br>
+                <h3>การวน Loop ที่ไม่รู้รอบ (do...while)</h3>  
+                <p>การวนซ้ำแบบที่จะมีการทำงานอย่างน้อยหนึ่งครั้ง ก่อนจะตรวจสอบเงื่อนไขในการทำซ้ำครั้งถัดไป
+                    เหมาะในสถานการณ์ที่ต้องการให้การดำเนินการเกิดขึ้นอย่างน้อยหนึ่งครั้ง แม้เงื่อนไขในส่วน while จะเป็นเท็จตั้งแต่ต้นก็ตาม
+                </p>
+            </div> 
+            <button class="btn-more-details" data-modal-target="#modal-do-while">More Details</button>
+        </div>
+
+            <!-- 7.การวน Loop ที่รู้รอบ (for Loop) -->
+            <div class="card content-card" data-topic-id="7">
+                <div class="content-wrapper">
+                    <div class="icon-box">🔁</div>
+                        <h3>การวน Loop ที่รู้รอบ <br>(for Loop)</h3>
+                        <p>การวนซ้ำที่ใช้เมื่อทราบจำนวนรอบที่จะวน<br>อย่างแน่ชัด โดยมี 3 ส่วนคือ ค่าเริ่มต้น เงื่อนไข และการเปลี่ยนแปลงค่า</p>
+                    </div>
+                <button class="btn-more-details" data-modal-target="#modal-for-loop">More Details</button>
+            </div>
+
+            <!-- 8.การตรวจสอบตัวแปร (isset) -->
+             <div class="card content-card" data-topic-id="8">
+            <div class="content-wrapper">
+                <div class="icon-box">🔍</div>
+                <h3>การตรวจสอบตัวแปร (isset)</h3>
+                <p>ฟังก์ชันที่ใช้ตรวจสอบว่าตัวแปรถูกตั้งค่า<br>และมีค่าที่ไม่ใช่ NULL หรือไม่ เพื่อควบคุมทิศทางของโปรแกรม</p>
+            </div>
+            <button class="btn-more-details" data-modal-target="#modal-isset">More Details</button>
+        </div>
+
+            <!-- 9.การกำหนดค่า NULL -->
+             <div class="card content-card" data-topic-id="9">
+            <div class="content-wrapper">
+                <div class="icon-box">🚫</div>
+                <h3>การกำหนดค่า <br> " NULL "</h3>
+                <p>ค่าพิเศษที่หมายถึง "ไม่มีค่า" หรือ "ไม่ถูกกำหนด" ใช้สำหรับล้างข้อมูลของตัวแปร<br>ในหน่วยความจำ</p>
+            </div>
+            <button class="btn-more-details" data-modal-target="#modal-null-value">More Details</button>
+        </div>
+
+            <!-- 10.Random Program & Modulo -->
+             <div class="card content-card" data-topic-id="10">
+            <div class="content-wrapper">
+                <div class="icon-box">🎲</div>
+                <h3>Random Program <br> & Modulo</h3>
+                <p>การใช้ฟังก์ชัน rand() เพื่อสุ่มตัวเลข <br>และใช้ Modulo Operator (%) ในการ<br>ตรวจสอบว่าเลขนั้นเป็นเลขคู่หรือเลขคี่</p>
+            </div>
+            <button class="btn-more-details" data-modal-target="#modal-random-program">More Details</button>
+        </div>
+
+            <!-- 11.การใช้คำสั่ง Switch Case -->
+             <div class="card content-card" data-topic-id="11">
+        <div class="content-wrapper">
+            <div class="icon-box">☕</div>
+            <h3>การใช้คำสั่ง Switch Case</h3>
+            <p>การเปรียบเทียบค่าของตัวแปรเดียว<br>กับหลายกรณีอย่างกระชับ โดยใช้ break <br>เพื่อหยุดการทำงานเมื่อพบกรณีที่ตรงกัน</p>
+        </div>
+        <button class="btn-more-details" data-modal-target="#modal-switch-menu">More Details</button>
+        </div>
+
+            <!-- 12.การใช้คำสั่ง if...else -->
+             <div class="card content-card" data-topic-id="12">
+            <div class="content-wrapper">
+                <div class="icon-box">⚖️</div>
+                <h3>การใช้คำสั่ง if...else</h3>
+                <p>โครงสร้างพื้นฐานในการควบคุมทิศทาง<br>การทำงานของโปรแกรม โดยอาศัยการตัดสินใจจากเงื่อนไขที่เป็นจริงหรือเท็จ</p>
+            </div>
+            <button class="btn-more-details" data-modal-target="#modal-if-else">More Details</button>
+        </div>
+
+            <!-- 13.การออกแบบปุ่มด้วย CSS Class -->
+             <div class="card content-card" data-topic-id="13">
+            <div class="content-wrapper">
+                <div class="icon-box">🖱️</div>
+                <h3>การออกแบบปุ่มด้วย <br>CSS Class</h3>
+                <p>การใช้ Class ต่าง ๆ (เช่น btn-primary,<br> btn-danger) เพื่อกำหนดรูปแบบและสีสัน<br>ที่หลากหลายให้กับปุ่ม</p>
+            </div>
+            <button class="btn-more-details" data-modal-target="#modal-buttons">More Details</button>
+        </div>
+
+            <!-- 14.การจัดการตารางข้อมูล (Table) -->
+             <div class="card content-card" data-topic-id="14">
+            <div class="content-wrapper">
+                <div class="icon-box">📊</div>
+                <h3>การจัดการตารางข้อมูล (Table)</h3>
+                <p>การจัดระเบียบข้อมูลเป็นแถวและคอลัมน์ <br>พร้อมการใช้ Class เพื่อกำหนดรูปแบบตาราง<br>ที่สวยงามและอ่านง่าย</p>
+            </div>
+            <button class="btn-more-details" data-modal-target="#modal-table">More Details</button>
+        </div>
+
+            <!-- 15.การออกแบบ Form ด้วย Class -->
+             <div class="card content-card" data-topic-id="18">
+            <div class="content-wrapper">
+                <div class="icon-box">✍️</div>
+                <h3>การออกแบบ Form <br>ด้วย Class</h3>
+                <p>การใช้ Class เช่น form-control และ <br>form-group เพื่อจัดรูปแบบและจัดกลุ่ม<br>ช่องป้อนข้อมูลให้ดูเป็นระเบียบและทันสมัย</p>
+            </div>
+            <button class="btn-more-details" data-modal-target="#modal-form-styling">More Details</button>
+        </div>
+
+            <!-- 16.การจัดการตัวเลือก (Radio & Checkbox) -->
+            <div class="card content-card" data-topic-id="16">
+            <div class="content-wrapper">
+                <div class="icon-box">✅</div>
+                <h3>การจัดการตัวเลือก <br>(Radio & Checkbox)</h3>
+                <p>การใช้ Radio สำหรับตัวเลือกเดียว และ Checkbox สำหรับการเลือกได้หลายตัวเลือก พร้อมการจัดรูปแบบด้วย form-check</p>
+            </div>
+            <button class="btn-more-details" data-modal-target="#modal-radio-checkbox">More Details</button>
+        </div>
+
+            <!-- 17.Form Input: Date and Time -->
+             <div class="card content-card" data-topic-id="17">
+            <div class="content-wrapper">
+                <div class="icon-box">⏰</div>
+                <h3>Form Input: Date <br>and Time</h3>
+                <p>การใช้ input type ใหม่ใน HTML5 เพื่อให้ผู้ใช้สามารถเลือก วัน เวลา เดือน หรือสัปดาห์ <br>ผ่านเครื่องมือของ Browser</p>
+            </div>
+            <button class="btn-more-details" data-modal-target="#modal-date-time">More Details</button>
+        </div>
+
+            <!-- 18.การแสดงผลและตกแต่งรูปภาพ -->
+             <div class="card content-card" data-topic-id="18">
+            <div class="content-wrapper">
+                <div class="icon-box">🖼️</div>
+                <h3>การแสดงผลและตกแต่งรูปภาพ</h3>
+                <p>การใช้แท็ก img ร่วมกับ Classs ต่าง ๆ <br>เพื่อควบคุมตำแหน่ง ขนาด และรูปร่าง<br>ของรูปภาพบนหน้าเว็บ</p>
+            </div>
+            <button class="btn-more-details" data-modal-target="#modal-images">More Details</button>
+        </div>
+
+            <!-- 19.การฝัง Google Maps -->
+             <div class="card content-card" data-topic-id="19">
+            <div class="content-wrapper">
+                <div class="icon-box">🗺️</div>
+                <h3>การฝัง Google Maps</h3>
+                <p>การใช้แท็ก iframe เพื่อแสดงแผนที่แบบโต้ตอบจาก Google Maps บนหน้าเว็บ พร้อมการกำหนดขนาดและการโหลดแบบ Lazy Load</p>
+            </div>
+            <button class="btn-more-details" data-modal-target="#modal-google-map">More Details</button>
+        </div>
+
+            <!-- 20.การตัดสินใจแบบหลายระดับ -->
+            <div class="card content-card" data-topic-id="20">
+            <div class="content-wrapper">
+                <div class="icon-box">🧠</div>
+                <h3>การตัดสินใจ<br>แบบหลายระดับ</h3>
+                <p>การใช้ if-else เพื่อตัดสินใจเงื่อนไขหลัก <br>(เช่น ประเภทลูกค้า) ก่อน 
+                    แล้วใช้ Switch Case เพื่อจัดการเงื่อนไขย่อย (เช่น ระดับสมาชิก) <br>ที่ซับซ้อน</p>
+            </div>
+            <button class="btn-more-details" data-modal-target="#modal-nested-logic">More Details</button>
+        </div>  
+
+            <!-- 21.Dynamic Content Generation -->
+             <div class="card content-card" data-topic-id="21">
+            <div class="content-wrapper">
+                <div class="icon-box">💻</div>
+                <h3>Dynamic Content Generation</h3>
+                <p>การใช้ PHP (Server-side) ในการสร้างเนื้อหา HTML ที่เปลี่ยนแปลงได้ เพื่อให้เว็บไซต์เป็นแบบไดนามิกและสามารถโต้ตอบกับข้อมูลได้</p>
+            </div>
+            <button class="btn-more-details" data-modal-target="#modal-html-php">More Details</button>
+        </div>
+        </div> 
+    </section>
+
+    <footer>
+        <p><h4>ที่มาของข้อมูลและภาพจาก Google , Chat GPT และ Google Gemini</h4></p>
+        <p>© Presented By 664244103 นางสาวศุภวดี จรรยากูล</p>
+    </footer>
+
+    <button id="backToTop">↑</button>
+
+    <!-- 1.Modal: Operators -->
+    <dialog id="modal-operators" class="modal-dialog">
+        <div class="modal-header">
+            <h3>ตัวดำเนินการ (Operators) ใน PHP</h3>
+            <button class="modal-close-btn" data-close-modal>❌</button>
+        </div>
+        <div class="modal-body">
+            <p>แบ่งออกเป็น 3 ส่วนหลัก ได้แก่ ตัวดำเนินการทางคณิตศาสตร์ (Arithmetic Operators), 
+                ตัวดำเนินการเพิ่ม-ลดค่า (Increment/Decrement Operators), และ ตัวดำเนินการกำหนดค่าแบบย่อ (Assignment Operators)</p>
+            
+            <div class="code-text-container">
+                <div class="code-block">
+                    <pre><code class="language-php">
+//ตัวดำเนินการต่างๆ
+$x = 12;
+$y = 5;
+echo "x = ", $x, "&lt;br&gt;"; 
+echo "y = ", $y, "&lt;br&gt;"; 
+echo "x + y = ", $x + $y , "&lt;br&gt;";
+echo "x - y = ", $x - $y , "&lt;br&gt;";
+echo "x * y = ", $x * $y , "&lt;br&gt;";
+echo "x / y = ", $x / $y , "&lt;br&gt;";
+echo "x % y = ", $x % $y , "&lt;br&gt;";
+
+echo "&lt;hr&gt;"; 
+
+$a = 5;
+echo "ตัวแปร a = ", $a , "&lt;br&gt;";
+echo "a++ (Post-increment): ", $a++ , "&lt;br&gt;";
+echo "หลังใช้งานตัวแปร a เท่ากับ ", $a , "&lt;br&gt;";
+
+$b = 10;
+echo "ตัวแปร b = ", $b , "&lt;br&gt;";
+echo "++b (Pre-increment): ", ++$b , "&lt;br&gt;";
+echo "หลังใช้งานตัวแปร b เท่ากับ ", $b , "&lt;br&gt;";
+
+echo "&lt;hr&gt;"; 
+
+$w = $x = 7;
+$y = 5;
+$z = 2;
+$x += $y; 
+echo "x += y คือ ", $x , "&lt;br&gt;"; 
+echo "z -= w คือ ", $z -= $w, "&lt;br&gt;";
+                    </code></pre>
+                </div>
+                
+                <div class="text-output-result">
+                    <h4>ผลลัพธ์ (Output)</h4>
+                    <p class="code-output-text">
+                        x = 12<br>
+                        y = 5<br>
+                        x + y = 17<br>
+                        x - y = 7<br>
+                        x * y = 60<br>
+                        x / y = 2.4<br>
+                        x % y = 2<br>
+                        <hr>
+                        ตัวแปร a = 5<br>
+                        a++ (Post-increment): 5<br>
+                        หลังใช้งานตัวแปร a เท่ากับ 6<br><br>
+                        ตัวแปร b = 10<br>
+                        ++b (Pre-increment): 11<br>
+                        หลังใช้งานตัวแปร b เท่ากับ 11<br>
+                        <hr>
+                        x += y คือ 12<br>
+                        z -= w คือ -5<br>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </dialog>
+
+    <!-- 2.Modal: Two-Dimensional Array -->
+    <dialog id="modal-array2d" class="modal-dialog">
+        <div class="modal-header">
+            <h3>อาร์เรย์สองมิติ (Two-Dimensional Array) ใน PHP</h3>
+            <button class="modal-close-btn" data-close-modal>❌</button>
+        </div>
+        <div class="modal-body">
+            <p>อาร์เรย์สองมิติใช้เก็บข้อมูลในลักษณะตาราง (Rows and Columns) โดยดัชนีตัวแรกแทนคอลัมน์ (Column) และดัชนีตัวที่สองแทนแถว (Row)</p>
+            
+            <div class="code-text-container">
+                <div class="code-block">
+                    <pre><code class="language-php">
+    // การสร้างอาร์เรย์สองมิติ ขนาด 3x3
+    $aa[0][0] = 10;  $aa[1][0] = 20;  $aa[2][0] = 30;   
+    $aa[0][1] = 40;  $aa[1][1] = 50;  $aa[2][1] = 60;   
+    $aa[0][2] = 70;  $aa[1][2] = 80;  $aa[2][2] = 90;   
+
+    echo "การเข้าถึงค่าเฉพาะตำแหน่ง:&lt;br&gt;"; 
+    echo "Array aa[2][1] = ", $aa[2][1], "&lt;br&gt;";  
+    echo "Array aa[0][2] = ", $aa[0][2], "&lt;br&gt;";  
+
+    echo "&lt;hr&gt;";  
+
+    echo "ผลรวมของ Array ทั้งหมด:&lt;br&gt;"; 
+    $sum = $aa[0][0] + $aa[1][0] + $aa[2][0]    
+        + $aa[0][1] + $aa[1][1] + $aa[2][1]
+        + $aa[0][2] + $aa[1][2] + $aa[2][2];
+    echo "ผลรวม = ", $sum;
+
+    echo "&lt;hr&gt;";
+    echo "ค่าทั้งหมดในตาราง (วนลูป):&lt;br&gt;";
+    for ($r = 0; $r &lt; 3; $r++) {
+        for ($c = 0; $c &lt; 3; $c++) {
+            echo $aa[$c][$r], " ";
+        }
+        echo "&lt;br&gt;";
+    }
+                    </code></pre>
+                </div>
+
+                <div class="text-output-result">
+                    <h4>ผลลัพธ์ (Output)</h4>
+                    <p class="code-output-text">
+                        การเข้าถึงค่าเฉพาะตำแหน่ง:<br>
+                        Array aa[2][1] = 60<br>
+                        Array aa[0][2] = 70<br>
+                        <hr>
+                        ผลรวมของ Array ทั้งหมด:<br>
+                        ผลรวม = 450<br>
+                        <hr>
+                        ค่าทั้งหมดในตาราง (วนลูป):<br>
+                        10 20 30 <br>
+                        40 50 60 <br>
+                        70 80 90 <br>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </dialog>
+
+    <!-- 3.Modal: Associative Array -->
+<dialog id="modal-assoc-array" class="modal-dialog">
+    <div class="modal-header">
+        <h3>อาร์เรย์แบบสัมพันธ์ (Associative Array) ใน PHP</h3>
+        <button class="modal-close-btn" data-close-modal>❌</button>
+    </div>
+    <div class="modal-body">
+        <p>
+            อาร์เรย์แบบสัมพันธ์ (Associative Array) ใช้เก็บข้อมูลในรูปแบบ “key => value”
+            โดย key จะเป็นชื่อกำหนดเอง เช่น “ชื่อ”, “อายุ”, “อีเมล” <br> 
+            เหมาะสำหรับจัดเก็บข้อมูลที่เป็นชุดข้อมูลที่เกี่ยวข้องกัน เช่น ข้อมูลนักเรียนหรือสินค้า
+        </p>
+
+        <div class="code-text-container">
+            <div class="code-block">
+                <pre><code class="language-php">
+    // ตัวอย่างการสร้างอาร์เรย์แบบสัมพันธ์
+    $student = array(
+        "name" => "Martin Garrix",
+        "age" => 34,
+        "major" => "Computer Science",
+        "email" => "Martin Garrix@example.com"
+    );
+
+    // แสดงผลข้อมูล
+    echo "ชื่อ: " . $student["name"] . "&lt;br&gt;";
+    echo "อายุ: " . $student["age"] . "&lt;br&gt;";
+    echo "สาขา: " . $student["major"] . "&lt;br&gt;";
+    echo "อีเมล: " . $student["email"] . "&lt;br&gt;";
+
+    echo "&lt;hr&gt;";
+
+    // การวนลูปแสดงข้อมูลทั้งหมดในอาร์เรย์
+    foreach ($student as $key => $value) {
+        echo ucfirst($key) . ": " . $value . "&lt;br&gt;";  
+    }
+                </code></pre>
+            </div>
+
+            <div class="text-output-result">
+                <h4>ผลลัพธ์ (Output)</h4>
+                <p class="code-output-text">
+                    ชื่อ: Martin Garrix<br>
+                    อายุ: 34<br>
+                    สาขา: Computer Science<br>
+                    อีเมล: Martin Garrix@example.com<br>
+                    <hr>
+                    Name: Martin Garrix<br>
+                    Age: 34<br>
+                    Major: Computer Science<br>
+                    Email: Martin Garrix@example.com<br>
+                </p>
+            </div>
+        </div>
+    </div>
+</dialog>
+
+    <!-- 4.การสร้างและแสดงผลอาร์เรย์แบบสัมพันธ์ (Associative Array)  -->
+        <dialog id="modal-topic-4" class="modal-dialog">
+    <div class="modal-header">
+        <h3>อาร์เรย์หลายมิติแบบสัมพันธ์ (Multidimensional Associative Array) ใน PHP</h3>
+        <button class="modal-close-btn" data-close-modal>❌</button>
+    </div>
+    <div class="modal-body">
+        <p>
+            การสร้างและแสดงผลอาร์เรย์แบบสัมพันธ์ (Associative Array) 
+            คือการจัดเก็บชุดข้อมูลในภาษา PHP โดยใช้ ป้ายกำกับที่เป็นข้อความ (String Key) แทนการใช้ตัวเลขเป็นดัชนี (Index) แบบปกติ
+        </p>
+        
+        <div class="code-text-container">
+            <div class="code-block">
+                <pre><code class="language-php">
+    // สร้างอาร์เรย์สำหรับเก็บคะแนนนักเรียน
+    $scores = array(
+        "Somchai" => array("Math" => 85, "Sci" => 92, "Eng" => 77),
+        "Suda"    => array("Math" => 95, "Sci" => 88, "Eng" => 90),
+        "Boon"    => array("Math" => 70, "Sci" => 81, "Eng" => 75)
+    );
+
+    echo "คะแนนวิชาคณิตศาสตร์ของสมชาย: " . $scores["Somchai"]["Math"]; 
+    echo "คะแนนวิชาภาษาอังกฤษของสุดา: " . $scores["Suda"]["Eng"];  
+    echo "คะแนนวิชาวิทยาศาสตร์ของบุญ: " . $scores["Boon"]["Sci"];   
+                </code></pre>
+            </div>
+            
+            <div class="text-output-result">
+                <h4>ผลลัพธ์ (Output)</h4>
+                <p class="code-output-text">
+                    คะแนนวิชาคณิตศาสตร์ของสมชาย: 85<br>
+                    คะแนนวิชาภาษาอังกฤษของสุดา: 90<br>
+                    คะแนนวิชาวิทยาศาสตร์ของบุญ: 81
+                </p>
+            </div>
+        </div>
+    </div>
+</dialog>
+
+    <!-- 5.การคำนวณทางคณิตศาสตร์ (Date & Unit Calculation) -->
+    <dialog id="modal-calculation" class="modal-dialog">
+        <div class="modal-header">
+            <h3>การคำนวณทางคณิตศาสตร์ (BMI & Format Number) ใน PHP</h3>
+            <button class="modal-close-btn" data-close-modal>❌</button>
+        </div>
+        <div class="modal-body">
+            <p>
+                เพื่อแสดงให้เห็นว่า PHP สามารถจัดการกับตัวแปรและดำเนินการทางคณิตศาสตร์ที่ซับซ้อน เช่น การจัดการเวลาและการแปลงหน่วย ได้อย่างมีประสิทธิภาพ
+                ตัวอย่างการใช้สูตรคำนวณ ค่าดัชนีมวลกาย (BMI) ในหน่วยกิโลกรัมต่อตารางเมตร 
+                และการใช้ฟังก์ชัน number_format() เพื่อจำกัดผลลัพธ์ให้แสดงทศนิยม 2 ตำแหน่ง
+            </p>
+            
+            <div class="code-text-container">
+                <div class="code-block">
+                    <pre><code class="language-php">
+    // ข้อมูลนำเข้า
+    $weight_kg = 75; // น้ำหนัก (กิโลกรัม)
+    $height_cm = 175; // ส่วนสูง (เซนติเมตร)
+
+    // 1. แปลงส่วนสูงเป็นเมตร
+    $height_m = $height_cm / 100;
+
+    // 2. คำนวณ BMI: น้ำหนัก / (ส่วนสูง^2)
+    $bmi_raw = $weight_kg / ($height_m * $height_m);
+
+    // 3. จัดรูปแบบผลลัพธ์ให้มีทศนิยม 2 ตำแหน่ง
+    $bmi_formatted = number_format($bmi_raw, 2);
+
+    echo "น้ำหนัก: " . $weight_kg . " kg&lt;br&gt;";
+    echo "ส่วนสูง: " . $height_m . " m&lt;br&gt;";
+
+    echo "&lt;hr&gt;"; 
+
+    echo "ค่า BMI ที่คำนวณได้ (ทศนิยมเต็ม): " . $bmi_raw . "&lt;br&gt;";   
+    echo "ค่า BMI ที่จัดรูปแบบแล้ว: " . $bmi_formatted . "&lt;br&gt;";    
+
+    // คำแนะนำตามค่า BMI
+    if ($bmi_formatted < 18.5) {
+        echo "สถานะ: ผอมเกินไป";
+    } elseif ($bmi_formatted <= 24.9) {
+        echo "สถานะ: น้ำหนักปกติ";
+    } else {
+        echo "สถานะ: น้ำหนักเกิน";
+    }
+                    </code></pre>
+                </div>
+                
+                <div class="text-output-result">
+                    <h4>ผลลัพธ์ (Output)</h4>
+                    <p class="code-output-text">
+                        น้ำหนัก: 75 kg<br>
+                        ส่วนสูง: 1.75 m<br>
+                        <hr>
+                        ค่า BMI ที่คำนวณได้ (ทศนิยมเต็ม): 24.489795918367<br>
+                        ค่า BMI ที่จัดรูปแบบแล้ว: 24.49<br>
+                        สถานะ: น้ำหนักปกติ
+                    </p>
+                </div>
+            </div>
+        </div>
+    </dialog>
+
+    <!-- 6.การวน Loop ที่ไม่รู้รอบ (do...while) -->
+    <dialog id="modal-do-while" class="modal-dialog">
+    <div class="modal-header">
+        <h3>การวน Loop ที่ไม่รู้รอบ (do...while) ใน PHP</h3>
+        <button class="modal-close-btn" data-close-modal>❌</button>
+    </div>
+    <div class="modal-body">
+        <p>
+            คำสั่ง do...while เป็นการวนซ้ำแบบ Post-test loop คือจะมีการทำชุดคำสั่งก่อนอย่างน้อยหนึ่งรอบเสมอ 
+            จากนั้นจึงจะตรวจสอบเงื่อนไข (while) <br>ในการทำซ้ำครั้งถัดไป โปรแกรมนี้แสดงการวนซ้ำที่ไม่ทราบจำนวนรอบที่แน่นอน โดยใช้ค่าสุ่มเป็นจุดหยุด
+        </p>
+        
+        <div class="code-text-container">
+            <div class="code-block">
+                <pre><code class="language-php">
+    // การวน loop ที่ไม่รู้รอบ (ใช้ do...while)
+    $a = 1; // ตัวแปรเริ่มต้นนับรอบ
+    // กำหนดจุดหยุดแบบสุ่มระหว่าง 3 ถึง 12
+    $b = rand(3, 12); 
+
+    echo "ตัวแปร a (นับรอบ) = ", $a , "&lt;br&gt;";   
+    echo "ตัวแปร b (จุดหยุดแบบสุ่ม) = ", $b, "&lt;hr&gt;";   
+
+    // do: ทำชุดคำสั่งนี้ก่อน (อย่างน้อย 1 ครั้ง)
+    do 
+    {
+        echo "วนซ้ำรอบที่ ", $a , "&lt;br&gt;";
+        $a = $a + 1; // เพิ่มค่าตัวนับ
+    }
+    // while: ตรวจสอบเงื่อนไขหลังทำเสร็จ
+    while( $a <= $b ); 
+                </code></pre>
+            </div>
+            
+            <div class="text-output-result">
+                <h4>ผลลัพธ์ (Output) (ตัวอย่าง: สมมติ $b สุ่มได้ 7)</h4>
+                <p class="code-output-text">
+                    ตัวแปร a (นับรอบ) = 1<br>
+                    ตัวแปร b (จุดหยุดแบบสุ่ม) = 7<br>
+                    <hr>
+                    วนซ้ำรอบที่ 1<br>
+                    วนซ้ำรอบที่ 2<br>
+                    วนซ้ำรอบที่ 3<br>
+                    วนซ้ำรอบที่ 4<br>
+                    วนซ้ำรอบที่ 5<br>
+                    วนซ้ำรอบที่ 6<br>
+                    วนซ้ำรอบที่ 7<br>
+                </p>
+            </div>
+        </div>
+    </div>
+</dialog>
+
+    <!-- 7.การวน Loop ที่รู้รอบ (for Loop) -->
+     <dialog id="modal-for-loop" class="modal-dialog">
+    <div class="modal-header">
+        <h3>การวน Loop ที่รู้รอบ (for Loop) ใน PHP</h3>
+        <button class="modal-close-btn" data-close-modal>❌</button>
+    </div>
+    <div class="modal-body">
+        <p>
+            คำสั่ง for Loop เป็นการวนซ้ำที่กำหนดจำนวนรอบที่แน่นอนไว้ล่วงหน้า มักใช้เมื่อทราบว่าต้องการให้ชุดคำสั่งทำงานซ้ำกี่ครั้ง
+            โปรแกรมนี้จะทำการ<br>วนซ้ำ 10 รอบ เพื่อสุ่มตัวเลข (0-9) และตรวจสอบว่าเป็นเลขคู่หรือเลขคี่ในแต่ละรอบ
+        </p>
+        
+        <div class="code-text-container">
+            <div class="code-block">
+                <pre><code class="language-php">
+    // for Loop: รู้จำนวนรอบที่จะวน (10 รอบ)
+    for($a = 0; $a <= 9; $a=$a+1) // a เริ่มจาก 0 จนถึง 9 รวมเป็น 10 รอบ
+    {
+        $randNum = rand(0,9); // เก็บเลขสุ่มไว้ในตัวแปร
+
+        echo "วนรอบที่ ", $a+1, "&lt;br&gt;", " สุ่มตัวเลขได้ ", $randNum, "&lt;br&gt;";  
+
+        if ($randNum % 2 == 0) {
+            echo "เลขที่สุ่มมาคือ " , $randNum , " เป็นเลขคู่&lt;br&gt;";   
+        } else {
+            echo "เลขที่สุ่มมาคือ " , $randNum , " เป็นเลขคี่&lt;br&gt;";   
+        }
+
+        echo "&lt;hr&gt;"; 
+    }
+                </code></pre>
+            </div>
+            
+            <div class="text-output-result">
+                <h4>ผลลัพธ์ (Output) <br>(ตัวอย่าง 3 รอบแรก)</h4>
+                <p class="code-output-text">
+                    วนรอบที่ 1<br>
+                    สุ่มตัวเลขได้ 7<br>
+                    เลขที่สุ่มมาคือ 7 เป็นเลขคี่<br>
+                    <hr>
+                    วนรอบที่ 2<br>
+                    สุ่มตัวเลขได้ 4<br>
+                    เลขที่สุ่มมาคือ 4 เป็นเลขคู่<br>
+                    <hr>
+                    วนรอบที่ 3<br>
+                    สุ่มตัวเลขได้ 0<br>
+                    เลขที่สุ่มมาคือ 0 เป็นเลขคู่<br>
+                    <hr>
+                    ... (จนครบ 10 รอบ) ...
+                </p>
+            </div>
+        </div>
+    </div>
+</dialog>
+
+    <!-- 8.การตรวจสอบตัวแปร (isset) -->
+    <dialog id="modal-isset" class="modal-dialog">
+    <div class="modal-header">
+        <h3>การตรวจสอบตัวแปร (isset) ใน PHP</h3>
+        <button class="modal-close-btn" data-close-modal>❌</button>
+    </div>
+    <div class="modal-body">
+        <p>
+            ฟังก์ชัน isset() เป็นฟังก์ชันควบคุมที่ใช้คู่กับโครงสร้าง if/else
+            เพื่อยืนยันว่าตัวแปรที่ต้องการใช้งานนั้นถูกกำหนดค่าแล้วหรือยัง โดยมักใช้ใน<br>การรับค่าจาก Form หรือตรวจสอบ Session
+            ก่อนนำตัวแปรนั้นไปประมวลผลต่อ
+        </p>
+        
+        <div class="code-text-container">
+            <div class="code-block">
+                <pre><code class="language-php">
+    // isset ตรวจสอบว่ามีค่าแล้วหรือยัง
+    $name = "๋Jane"; // กำหนดค่าให้กับตัวแปร
+    if(isset($name))
+    {
+        echo "มีค่าตัวแปร";
+    }
+    else
+    {
+        echo "ไม่มีค่าตัวแปร";
+    }
+
+    // ถ้าเปลี่ยน $name = NULL; ผลลัพธ์จะแสดง "ไม่มีค่าตัวแปร"   
+                </code></pre>
+            </div>
+            
+            <div class="text-output-result">
+                <h4>ผลลัพธ์ (Output)</h4>
+                <p class="code-output-text">
+                    มีค่าตัวแปร
+                </p>
+            </div>
+        </div>
+    </div>
+</dialog>
+
+    <!-- 9.การกำหนดค่า NULL -->
+     <dialog id="modal-null-value" class="modal-dialog">
+    <div class="modal-header">
+        <h3>การกำหนดค่า NULL ใน PHP</h3>
+        <button class="modal-close-btn" data-close-modal>❌</button>
+    </div>
+    <div class="modal-body">
+        <p>
+            NULL ใช้ในการแสดงว่าตัวแปรนั้นไม่มีค่าอยู่ภายในเลย ซึ่งแตกต่างจากตัวแปรที่มีค่าเป็น 0 หรือ "" (สตริงว่าง) 
+            เมื่อกำหนดให้ตัวแปรเป็น NULL แล้ว ตัวแปรนั้นจะไม่สามารถผ่านการตรวจสอบของฟังก์ชัน isset() ได้
+        </p>
+        
+        <div class="code-text-container">
+            <div class="code-block">
+                <pre><code class="language-php">
+    $a = 15;
+    echo "ค่า a ก่อนกำหนดค่า NULL = " , $a , "&lt;br&gt;";  
+
+    // $a มีค่าเป็น 15 และ isset($a) เป็น True
+
+    $a = NULL; // กำหนดให้ตัวแปรไม่มีค่า
+    echo "ค่า a หลังจากกำหนดค่า NULL = " , $a;
+
+    // $a ไม่มีค่า และ isset($a) จะเป็น False
+                </code></pre>
+            </div>
+            
+            <div class="text-output-result">
+                <h4>ผลลัพธ์ (Output)</h4>
+                <p class="code-output-text">
+                    ค่า a ก่อนกำหนดค่า NULL = 15<br>
+                    ค่า a หลังจากกำหนดค่า NULL =
+                </p>
+            </div>
+        </div>
+    </div>
+</dialog>
+
+    <!-- 10.Random Program & Modulo -->
+     <dialog id="modal-random-program" class="modal-dialog">
+    <div class="modal-header">
+        <h3>Random Program & Modulo Operator ใน PHP</h3>
+        <button class="modal-close-btn" data-close-modal>❌</button>
+    </div>
+    <div class="modal-body">
+        <p>
+            โปรแกรมนี้สาธิตการทำงานร่วมกันของ HTML Form และ PHP Logic โดยใช้ฟังก์ชัน rand(min, max)
+            เพื่อสร้างตัวเลขสุ่ม และใช้ $num % 2 == 0 (Modulo) เพื่อแยกแยะเลขคู่/เลขคี่
+        </p>
+        
+        <div class="code-text-container">
+            <div class="code-block">
+                <pre><code class="language-php">
+    &lt;!-- ส่วน HTML เพื่อให้ผู้ใช้กดปุ่ม --&gt;
+    &lt;form action="random.php" method="post"&gt;
+        &lt;input type="submit" name="submit" value="สุ่มตัวเลข"&gt;
+    &lt;/form&gt;
+
+    &lt;?php
+        $num = rand(0,9); // สุ่มเลข 0-9
+
+        if ($num % 2 == 0) // Modulo: ตรวจสอบว่าหาร 2 แล้วเศษเป็น 0 (เลขคู่)     
+        { 
+            echo "เลขที่สุ่มมาคือ " , $num , " เป็นเลขคู่" ;
+        }
+        else
+        { 
+            echo "เลขที่สุ่มมาคือ " , $num , " เป็นเลขคี่" ;
+        }
+    ?&gt;
+                </code></pre>
+            </div>
+            
+            <div class="text-output-result">
+                <h4>ผลลัพธ์ (Output) <br>(ตัวอย่าง)</h4>
+                <p class="code-output-text">
+                    [ปุ่ม: สุ่มตัวเลข]<br>
+                    <hr>
+                    เมื่อกดปุ่มครั้งที่ 1:<br>
+                    เลขที่สุ่มมาคือ 5 เป็นเลขคี่<br>
+                    <hr>
+                    เมื่อกดปุ่มครั้งที่ 2:<br>
+                    เลขที่สุ่มมาคือ 8 เป็นเลขคู่
+                </p>
+            </div>
+        </div>
+    </div>
+</dialog>
+
+    <!-- 11.การใช้ Switch Case -->
+     <dialog id="modal-switch-menu" class="modal-dialog">
+    <div class="modal-header">
+        <h3>การใช้ Switch Case ใน PHP</h3>
+        <button class="modal-close-btn" data-close-modal>❌</button>
+    </div>
+    <div class="modal-body">
+        <p>
+            คำสั่ง switch เหมาะสำหรับสถานการณ์ที่ต้องตรวจสอบตัวแปรหนึ่งตัวกับทางเลือกจำนวนมาก (เช่น ระบบเมนู, การกำหนดสิทธิ์ผู้ใช้)
+            <br>โปรแกรมนี้เป็นการจำลองการตรวจสอบรายการสินค้าที่ผู้ใช้เลือกจาก Dropdown List
+        </p>
+        
+        <div class="code-text-container">
+            <div class="code-block">
+                <pre><code class="language-php">
+    &lt;!-- ส่วน HTML สำหรับ Form --&gt;
+    &lt;form action="" method="post"&gt;
+        &lt;select name="bakery"&gt;
+            &lt;option value="1"&gt;คาปูชิโน&lt;/option&gt; 
+            &lt;option value="2"&gt;ชาอู่หลง&lt;/option&gt;
+            &lt;option value="3"&gt;บลูเบอร์รี่พาย&lt;/option&gt;
+            &lt;option value="4"&gt;บราวนี่เค้ก&lt;/option&gt;
+        &lt;/select&gt;
+        &lt;input type="submit" name="submit" value="OK"&gt;
+    &lt;/form&gt;
+
+    &lt;?php
+        // โค้ด PHP
+        switch($_POST["bakery"]) 
+        {
+            case 1 :
+                echo "กาแฟคาปูชิโน ร้อนๆ แก้วละ 30 บาท"; break;     
+            case 2 :
+                echo "ชาอู่หลง หอมชุ่มคอ แก้วละ 25 บาท"; break;      
+            case 3 :
+                echo "บลูเบอร์รี่พาย หวานอร่อย ชิ้นละ 40 บาท"; break;      
+            case 4 :
+                echo "บราวนี่เค้ก นุ่มๆ น่าทาน ชิ้นละ 15 บาท"; break;       
+            default :
+                echo "เลือกตรวจสอบราคา และเชิญใช้บริการได้ค่ะ";       
+        }
+    ?&gt;
+                </code></pre>
+            </div>
+            
+            <div class="text-output-result">
+                <h4>ผลลัพธ์ (Output) <br>(ตัวอย่าง)</h4>
+                <p class="code-output-text">
+                    กรณีเลือก "ชาอู่หลง" (value=2):<br>
+                    ชาอู่หลง หอมชุ่มคอ แก้วละ 25 บาท
+                    <hr>
+                    กรณีเลือก "บราวนี่เค้ก" (value=4):<br>
+                    บราวนี่เค้ก นุ่มๆ น่าทาน ชิ้นละ 15 บาท
+                </p>
+            </div>
+        </div>
+    </div>
+</dialog>
+
+    <!-- 12.การใช้ If-else -->
+     <dialog id="modal-if-else" class="modal-dialog">
+    <div class="modal-header">
+        <h3>การใช้คำสั่ง if...else ใน PHP</h3>
+        <button class="modal-close-btn" data-close-modal>❌</button>
+    </div>
+    <div class="modal-body">
+        <p>
+            คำสั่ง if...else เป็นหัวใจของการเขียนโปรแกรม ใช้ในการแยกตรรกะออกเป็นสองทางเลือก
+            ตามผลลัพธ์ของการประเมินเงื่อนไข (Conditional Expression)
+            ในโปรแกรมนี้ เป็นการตรวจสอบว่าอายุของผู้ใช้ถึง 18 ปีบริบูรณ์แล้วหรือไม่
+        </p>
+        
+        <div class="code-text-container">
+            <div class="code-block">
+                <pre><code class="language-php">
+    $age = 22; // ตัวอย่าง: กำหนดอายุ 22 ปี
+
+    if ($age >= 18) { // เงื่อนไข: ถ้าอายุมากกว่าหรือเท่ากับ 18
+        echo "อายุ " . $age . " ปี : &lt;b&gt;คุณบรรลุนิติภาวะแล้ว&lt;/b&gt;";     
+    } else { // ถ้าเงื่อนไขข้างบนเป็นเท็จ (อายุน้อยกว่า 18)
+        echo "อายุ " . $age . " ปี : &lt;b&gt;คุณยังไม่บรรลุนิติภาวะ&lt;/b&gt;";    
+    }
+
+    // ตัวอย่างที่ 2: ถ้า $age = 15;
+    // ผลลัพธ์จะไปเข้าบล็อก else
+                </code></pre>
+            </div>
+            
+            <div class="text-output-result">
+                <h4>ผลลัพธ์ (Output) <br>(ตัวอย่าง)</h4>
+                <p class="code-output-text">
+                    เมื่อ $age = 22$:<br>
+                    อายุ 22 ปี : คุณบรรลุนิติภาวะแล้ว
+                    <hr>
+                    เมื่อ $age = 15$:<br>
+                    อายุ 15 ปี : คุณยังไม่บรรลุนิติภาวะ
+                </p>
+            </div>
+        </div>
+    </div>
+</dialog>
+
+    <!-- 13.การออกแบบปุ่มด้วย CSS Class -->
+     <dialog id="modal-buttons" class="modal-dialog">
+    <div class="modal-header">
+        <h3>การออกแบบปุ่มด้วย CSS Class ใน PHP</h3>
+        <button class="modal-close-btn" data-close-modal>❌</button>
+    </div>
+    <div class="modal-body">
+        <p>
+            การออกแบบปุ่มด้วย Class เป็นหลักการสำคัญของ CSS Frameworks ช่วยให้สามารถใช้ชุดสไตล์พื้นฐาน .btn
+            และสไตล์สีเฉพาะ <br>(เช่น .btn-primary) ร่วมกันได้อย่างมีประสิทธิภาพ
+        </p>
+        
+        <div class="code-text-container">
+            <div class="code-block">
+                <pre><code class="language-html">
+    &lt;!-- โค้ด HTML --&gt;     
+    &lt;button type="button"&gt;แบบปกติ&lt;/button&gt;       
+    &lt;button type="button" class="btn"&gt;แบบ btn&lt;/button&gt;      
+    &lt;button type="button" class="btn btn-primary"&gt;แบบ Primary&lt;/button&gt;      
+    &lt;button type="button" class="btn btn-danger"&gt;แบบ Danger&lt;/button&gt;    
+    &lt;button type="button" class="btn btn-success"&gt;แบบ Success&lt;/button&gt;  
+                </code></pre>
+            </div>
+            
+            <div class="text-output-result">
+                <h4>ตัวอย่าง CSS พื้นฐาน</h4>
+                <p class="code-output-text">
+                    สไตล์สีเฉพาะ <br>
+                    .btn-primary { background-color: #007bff; color: white; }<br>
+                    .btn-danger { background-color: #dc3545; color: white; }<br>
+                    .btn-success { background-color: #28a745; color: white; }<br>
+                </p>
+            </div>
+        </div>
+    </div>
+</dialog>
+
+    <!-- 14.การจัดการตารางข้อมูล (Table) -->
+     <dialog id="modal-table" class="modal-dialog">
+    <div class="modal-header">
+        <h3>การจัดการตารางข้อมูล (Table) ใน PHP </h3>
+        <button class="modal-close-btn" data-close-modal>❌</button>
+    </div>
+    <div class="modal-body">
+        <p>
+            ตาราง HTML เป็นส่วนสำคัญในการแสดงข้อมูลที่มีโครงสร้าง Class ต่าง ๆ ที่ใช้ในการตกแต่งตาราง (เช่น .table-striped) 
+            ซึ่งถ้าใช้ Bootstrap <br>จะช่วยให้ตารางดูเป็นมืออาชีพและน่าสนใจมากยิ่งขึ้น
+        </p>
+        
+        <div class="code-text-container">
+            <div class="code-block">
+                <pre><code class="language-html">
+    &lt;!-- ตัวอย่างการใช้ Class ที่น่าสนใจ (ต้องโหลด CSS Framework เช่น Bootstrap) --&gt; 
+    &lt;div class="container"&gt;
+        &lt;table class="table table-striped table-hover table-bordered"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                &lt;th&gt;รหัสสินค้า&lt;/th&gt;
+                &lt;th&gt;ชื่อสินค้า&lt;/th&gt;
+                &lt;th&gt;ราคาขาย&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                &lt;td&gt;001&lt;/td&gt;
+                &lt;td&gt;การใช้งาน Bootstrap&lt;/td&gt;
+                &lt;td class="table-primary"&gt;258&lt;/td&gt; &lt;!-- เพิ่มสีเฉพาะเซลล์ --&gt; 
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                &lt;td&gt;002&lt;/td&gt;
+                &lt;td&gt;การเขียนโปรแกรม php&lt;/td&gt;
+                &lt;td&gt;300&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                &lt;td&gt;003&lt;/td&gt;
+                &lt;td&gt;การเขียนโปรแกรมภาษา C&lt;/td&gt;
+                &lt;td&gt;250&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+            &lt;tfoot&gt;
+                &lt;tr&gt;
+                &lt;th colspan="3"&gt;รายการ 3 รายการ&lt;/th&gt;  
+                &lt;/tr&gt;
+            &lt;/tfoot&gt;
+        &lt;/table&gt;
+    &lt;/div&gt;
+                </code></pre>
+            </div>
+            
+            <div class="text-output-result">
+                <h4>หน้าที่ของ Class ต่าง ๆ</h4>
+                <p class="code-output-text">
+                    .table: ให้ Padding และสไตล์พื้นฐาน<br>
+                    .table-striped: <br>ใส่สีสลับแถว (อ่านง่าย)<br>
+                    .table-hover: <br>เปลี่ยนสีแถวเมื่อเมาส์ชี้<br>
+                    .table-bordered: <br>ตีเส้นขอบทุกเซลล์<br>
+                    .table-primary: <br>เปลี่ยนพื้นหลังเฉพาะเซลล์เป็นสีน้ำเงิน
+                </p>
+            </div>
+        </div>
+    </div>
+</dialog>
+
+    <!-- 15.การออกแบบ Form ด้วย Class -->
+     <dialog id="modal-form-styling" class="modal-dialog">
+    <div class="modal-header">
+        <h3>การออกแบบ Form ด้วย Class ใน PHP</h3>
+        <button class="modal-close-btn" data-close-modal>❌</button>
+    </div>
+    <div class="modal-body">
+        <p>
+            การออกแบบ Form ที่ดีต้องอาศัยการจัดกลุ่ม (.form-group) และการจัดรูปแบบ Input 
+            (.form-control) เพื่อให้ผู้ใช้สามารถกรอกข้อมูล<br>ได้อย่างง่ายดายและเป็นระเบียบ
+        </p>
+        
+        <div class="code-text-container">
+            <div class="code-block">
+                <pre><code class="language-html">
+    &lt;div class="container"&gt;
+        &lt;form action="" method="post"&gt;
+            
+            &lt;!-- ตัวอย่างที่ 1: ใช้ div.form-control ห่อหุ้ม --&gt;
+            &lt;div class="form-control"&gt;
+                &lt;label&gt;ชื่อ สกุล : &lt;/label&gt;
+                &lt;input type="text" name="fullname" <br>      class="form-control" placeholder="กรุณาป้อนชื่อ"&gt;  
+                &lt;label&gt;รหัสผ่าน : &lt;/label&gt;
+                &lt;input type="password" name="txtPassword"<br>      class="form-control" placeholder="รหัสผ่าน"&gt;  
+            &lt;/div&gt;
+
+            &lt;!-- ตัวอย่างที่ 2: ใช้ div.form-group (นิยมใช้จัดกลุ่มเดี่ยว) --&gt;    
+            &lt;div class="form-group"&gt;
+                &lt;label&gt;ตัวเลข : &lt;/label&gt;
+                &lt;input type="number" name="txtNumber" <br>      class="form-control" placeholder="กรุณากรอกตัวเลข"&gt;   
+            &lt;/div&gt;
+            
+            &lt;button type="submit"&gt;Submit&lt;/button&gt;
+            &lt;button type="reset"&gt;Reset&lt;/button&gt;
+        &lt;/form&gt;
+    &lt;/div&gt;
+                </code></pre>
+            </div>
+            
+            <div class="text-output-result">
+                <h4>ผลลัพธ์การจัดรูปแบบ <br>(CSS Effect)</h4>
+                <p class="code-output-text">
+                    .form-control (บน Input): ทำให้ Input มีความกว้างเต็ม 100% ของพื้นที่และมีสไตล์ขอบ/สีที่สวยงาม<br>
+                    .form-group (บน Div): <br>สร้างระยะห่างที่เหมาะสมด้านบนและล่างของกลุ่ม Input (เช่น ชื่อ-สกุล) กับ Input ถัดไป
+                </p>
+            </div>
+        </div>
+    </div>
+</dialog>
+
+    <!-- 16.การจัดการตัวเลือก (Radio & Checkbox) -->
+     <dialog id="modal-radio-checkbox" class="modal-dialog">
+    <div class="modal-header">
+        <h3>การจัดการตัวเลือก (Radio & Checkbox) ใน PHP</h3>
+        <button class="modal-close-btn" data-close-modal>❌</button>
+    </div>
+    <div class="modal-body">
+        <p>
+            การเลือกตัวเลือกเป็นสิ่งสำคัญใน Form โดย Radio ใช้บังคับให้เลือกเพียงทางเดียวเท่านั้น
+            ส่วน Checkbox เปิดโอกาสให้ผู้ใช้เลือกได้<br>หลายรายการ
+        </p>
+        
+        <div class="code-text-container">
+            <div class="code-block">
+                <pre><code class="language-html">
+    &lt;!-- Radio Buttons (เลือกได้ 1 เดียว) --&gt;
+    &lt;div class="form-check"&gt;
+        &lt;label&gt;
+            &lt;input type="radio" class="form-check-input" <br>    name="gender" value="male" checked&gt; ผู้ชาย
+        &lt;/label&gt;
+        &lt;label&gt;
+            &lt;input type="radio" class="form-check-input" <br>    name="gender" value="female"&gt; ผู้หญิง
+        &lt;/label&gt;
+    &lt;/div&gt;
+
+    &lt;!-- Checkboxes (เลือกได้หลายอัน) --&gt;
+    &lt;div class="form-check"&gt;
+        &lt;label&gt;
+            &lt;input type="checkbox" class="form-check-input"   <br>    name="hobbies[]" value="reading"&gt; อ่านหนังสือ
+        &lt;/label&gt;
+        &lt;label&gt;
+            &lt;input type="checkbox" class="form-check-input"   <br>    name="hobbies[]" value="coding" checked&gt; เขียนโค้ด
+        &lt;/label&gt;
+    &lt;/div&gt;
+                </code></pre>
+            </div>
+            
+            <div class="text-output-result">
+                <h4>ข้อแตกต่างหลัก</h4>
+                <p class="code-output-text">
+                    Radio: ใช้ name="gender" เดียวกัน<br>ทุกตัวเลือก<br>
+                    Checkbox: ใช้ name="hobbies[]" <br>เพื่อส่งค่ากลับไปเป็น Array เมื่อเลือกหลายรายการ
+                </p>
+            </div>
+        </div>
+    </div>
+</dialog>
+
+    <!-- 17.Form Input: Date and Time -->
+     <dialog id="modal-date-time" class="modal-dialog">
+    <div class="modal-header">
+        <h3>Form Input : Date and Time ใน PHP</h3>
+        <button class="modal-close-btn" data-close-modal>❌</button>
+    </div>
+    <div class="modal-body">
+        <p>
+            การใช้ type="date", type="time" และอื่น ๆ ช่วยให้การกรอกข้อมูลดูเป็นมืออาชีพ 
+            เนื่องจาก Browser จะแสดงปฏิทินหรือเครื่องมือเลือกเวลา<br>ให้โดยอัตโนมัติ ซึ่งต่างจากการใช้ type="text" แบบเดิม
+        </p>
+        
+        <div class="code-text-container">
+            <div class="code-block">
+                <pre><code class="language-html">
+    &lt;div class="container"&gt;
+        &lt;form&gt;
+            &lt;div class="form-group"&gt;
+                &lt;label&gt;Date : &lt;/label&gt;
+                &lt;input type="date" class="form-control"  <br>   value="2025-01-01" name="txtDate"&gt;
+            &lt;/div&gt;
+
+            &lt;div class="form-group"&gt;
+                &lt;label&gt;Date Time : &lt;/label&gt;
+                &lt;input type="datetime-local" class="form-control"    
+    value="2025-01-01T12:00:00" name="txtDateTime"&gt;
+            &lt;/div&gt;
+            
+            &lt;div class="form-group"&gt;
+                &lt;label&gt;Time : &lt;/label&gt;
+                &lt;input type="time" class="form-control"  <br>    value="12:30:59" name="txtTime"&gt;
+            &lt;/div&gt;
+        &lt;/form&gt;
+    &lt;/div&gt;
+                </code></pre>
+            </div>
+            
+            <div class="text-output-result">
+                <h4>รูปแบบค่า (Value Format)</h4>
+                <p class="code-output-text">
+                    Date: YYYY-MM-DD<br>
+                    Datetime-local:<br> YYYY-MM-DDTHH:MM:SS<br>
+                    Time: HH:MM:SS
+                </p>
+            </div>
+        </div>
+    </div>
+</dialog>
+
+    <!-- 18.การแสดงผลและตกแต่งรูปภาพ -->
+     <dialog id="modal-images" class="modal-dialog">
+    <div class="modal-header">
+        <h3>การแสดงผลและตกแต่งรูปภาพ ใน PHP</h3>
+        <button class="modal-close-btn" data-close-modal>❌</button>
+    </div>
+    <div class="modal-body">
+        <p>
+            การจัดการรูปภาพให้เหมาะสมกับทุกขนาดหน้าจอ (Responsive Design) 
+            โดยการใช้ Class ต่าง ๆ ช่วยให้เราควบคุมการจัดวางรูปภาพ<br>ได้อย่างรวดเร็ว
+        </p>
+        
+        <div class="code-text-container">
+            <div class="code-block">
+                <pre><code class="language-html">
+    &lt;!-- จัดให้อยู่ตรงกลาง --&gt;
+    &lt;div class="text-center"&gt;
+        &lt;img src="bird4.jpg"&gt;
+    &lt;/div&gt;
+
+    &lt;!-- จัดวางแบบ Float และการยกเลิก --&gt;
+    &lt;p&gt;ข้อความนี้จะไหลไปอยู่ข้างๆ รูปภาพที่ชิดซ้าย&lt;/p&gt;   
+    &lt;img src="bird3.jpg" class="float-start"&gt; 
+
+    &lt;!-- รูปภาพวงกลม --&gt;
+    &lt;img src="bird2.jpg" class="rounded-circle"&gt;
+
+    &lt;!-- ย่อรูปภาพเหลือ 25% (Responsive) --&gt;
+    &lt;img src="bird1.jpg" class="w-25"&gt;
+    &lt;img src="bird2.jpg" class="w-25"&gt;
+                </code></pre>
+            </div>
+            
+            <div class="text-output-result">
+                <h4>Class และหน้าที่หลัก</h4>
+                <p class="code-output-text">
+                    .text-center : จัดองค์ประกอบที่เป็น Inline ให้อยู่กึ่งกลาง<br>
+                    .float-start/.float-end : จัดรูปภาพให้ชิดซ้าย/ขวา <br>   พร้อมให้เนื้อหาไหลล้อมรอบ<br>
+                    .rounded-circle : ทำให้รูปภาพเป็นวงกลม/วงรี<br>
+                    .w-25 : กำหนดความกว้างของรูปภาพเป็น 25%
+                </p>
+            </div>
+        </div>
+    </div>
+</dialog>
+
+    <!-- 19.การฝัง Google Maps -->
+     <dialog id="modal-google-map" class="modal-dialog">
+    <div class="modal-header">
+        <h3>การฝัง Google Maps ใน PHP</h3>
+        <button class="modal-close-btn" data-close-modal>❌</button>
+    </div>
+    <div class="modal-body">
+        <p>
+            การจำลองการฝังแผนที่จาก Google Maps (โดย URL ได้ถูกย่อเพื่อให้ง่ายต่อการแสดงผล) 
+            ซึ่งสามารถสร้างได้โดยตรงจากเว็บไซต์ Google Maps โดยการเลือกสถานที่ แล้วเลือก "แชร์" จากนั้นเลือก "ฝังแผนที่"
+        </p>
+        
+        <div class="code-text-container">
+            <div class="code-block">
+                <pre><code class="language-html">
+    &lt;center&gt;
+        &lt;div class="z-depth-1-half map-container"&gt;
+            &lt;iframe 
+                src="[... URL แผนที่จาก Google Maps ...]" 
+                width="600" 
+                height="450" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade"&gt;     
+            &lt;/iframe&gt;
+        &lt;/div&gt;
+    &lt;/center&gt;
+                </code></pre>
+            </div>
+            
+            <div class="text-output-result">
+                <h4>ขั้นตอนการนำไปใช้จริง</h4>
+                <p class="code-output-text">
+                    1. ไปที่ Google Maps และค้นหาสถานที่<br>ที่ต้องการ<br>
+                    2. คลิกที่ปุ่ม "แชร์" &gt; "ฝังแผนที่"<br>
+                    3. คัดลอกโค้ด &lt;iframe&gt; ทั้งหมดมาวาง<br>ในส่วน HTML ของคุณ<br>
+                    <br>
+                    (loading="lazy" เป็นคุณสมบัติที่แนะนำ<br>เพื่อเพิ่มความเร็วในการโหลดหน้าเว็บ)
+                </p>
+            </div>
+        </div>
+    </div>
+</dialog>
+
+    <!-- 20.การตัดสินใจแบบหลายระดับ -->
+     <dialog id="modal-nested-logic" class="modal-dialog">
+    <div class="modal-header">
+        <h3>การตัดสินใจแบบหลายระดับ ใน PHP</h3>
+        <button class="modal-close-btn" data-close-modal>❌</button>
+    </div>
+    <div class="modal-body">
+        <p>
+            การซ้อนคำสั่งเข้าด้วยกันช่วยให้โปรแกรมมีโครงสร้างที่ชัดเจนและอ่านง่ายกว่าการใช้ if...elseif...else ที่ยาวจนเกินไป
+            โดย if...else ทำหน้าที่<br>แยกกลุ่ม และ switch case ทำหน้าที่จัดการตัวเลือกจำนวนมากภายในกลุ่มนั้น
+        </p>
+        
+        <div class="code-text-container">
+            <div class="code-block">
+                <pre><code class="language-php">
+    $customerType = "VIP"; // เงื่อนไขหลัก
+    $membershipLevel = 2; // เงื่อนไขย่อย (จะถูกตรวจสอบต่อเมื่อเป็น VIP เท่านั้น)  
+    $discount = 0;
+
+    if ($customerType === "VIP") {
+        
+        // บล็อกนี้จะทำงานเมื่อ $customerType เป็น "VIP" เท่านั้น
+        switch ($membershipLevel) {
+            case 1: $discount = 10; break; // Bronze
+            case 2: $discount = 15; break; // Silver
+            case 3: $discount = 20; break; // Gold
+            default: $discount = 5; break;
+        }
+        echo "ลูกค้า VIP ระดับ " . $membershipLevel . " ได้ส่วนลด: "<br>     . $discount . "%";
+
+    } elseif ($customerType === "Regular") {
+        
+        $discount = 5;
+        echo "ลูกค้า Regular ได้ส่วนลด: " . $discount . "%";
+
+    } else {
+        
+        $discount = 0;
+        echo "ลูกค้า Guest ไม่ได้รับส่วนลด";
+    }
+                </code></pre>
+            </div>
+            
+            <div class="text-output-result">
+                <h4>ผลลัพธ์ (Output)</h4>
+                <p class="code-output-text">
+                    เมื่อ $customerType = VIP$ และ $membershipLevel = 2$ :    <br>
+                    ลูกค้า VIP ระดับ 2 ได้ส่วนลด: 15%
+                    <hr>
+                    เมื่อ $customerType = Regular$ :<br>
+                    ลูกค้า Regular ได้ส่วนลด: 5%
+                </p>
+            </div>
+        </div>
+    </div>
+</dialog>
+
+    <!-- 21.Dynamic Content Generation -->
+    <dialog id="modal-html-php" class="modal-dialog">
+    <div class="modal-header">
+        <h3>HTML และ PHP : การสร้างเนื้อหาแบบ Dynamic ใน PHP</h3>
+        <button class="modal-close-btn" data-close-modal>❌</button>
+    </div>
+    <div class="modal-body">
+        <p>
+            ไฟล์ PHP จะถูกอ่านโดย Web Server ก่อนที่จะส่งไปยัง Browser ของผู้ใช้ โดยทุกสิ่งที่ไม่ใช่โค้ด PHP (นอก &lt;?php ... ?&gt;) 
+            จะถูกส่งไป<br>เป็น HTML ปกติ ส่วนโค้ด PHP จะถูกประมวลผลและแปลงเป็น HTML ก่อนส่งออกไป
+        </p>
+        
+        <div class="code-text-container">
+            <div class="code-block">
+                <pre><code class="language-html">
+    &lt;!-- ไฟล์ต้องเป็น .php --&gt;
+    &lt;!DOCTYPE html&gt;
+    &lt;html lang="en"&gt;
+    &lt;head&gt;
+        &lt;title&gt;PHP in HTML&lt;/title&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;?php
+            $username = "User123";
+            $loginTime = date("H:i:s");
+        ?&gt;
+
+        &lt;h2&gt;
+            สวัสดีครับ/ค่ะ, &lt;?php echo $username; ?&gt;
+        &lt;/h2&gt;
+
+        &lt;div class="alert"&gt;
+            &lt;?php
+                if ((int)date('G') &lt; 12) {
+                    echo "&lt;p&gt;เข้าสู่ระบบล่าสุดเมื่อเวลา " . $loginTime . "   
+    (เช้า)&lt;/p&gt;"; 
+                } else {
+                    echo "&lt;p&gt;เข้าสู่ระบบล่าสุดเมื่อเวลา " . $loginTime . "   
+    (บ่าย/เย็น)&lt;/p&gt;"; 
+                }
+            ?&gt;
+        &lt;/div&gt;
+    &lt;/body&gt;
+    &lt;/html&gt;
+                </code></pre>
+            </div>
+            
+            <div class="text-output-result">
+                <h4>ผลลัพธ์ (Output)</h4>
+                <p class="code-output-text">
+                    โครงสร้าง HTML ที่ Browser ได้รับ (ตัวอย่าง): <br>
+                    &lt;h2&gt;สวัสดีครับ/ค่ะ, User123&lt;/h2&gt;<br>
+                    &lt;div class="alert"&gt;<br>
+                    &lt;p&gt;เข้าสู่ระบบล่าสุดเมื่อเวลา 11:20:56 (เช้า)&lt;/p&gt;<br>
+                    &lt;/div&gt;
+                </p>
+            </div>
+        </div>
+    </div>
+</dialog>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-php.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

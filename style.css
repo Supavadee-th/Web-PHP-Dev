@@ -1,0 +1,447 @@
+/* ---------------- Reset & Base ---------------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-image: linear-gradient(to bottom, #22ffc8, #47e0ff); 
+    background-attachment: fixed; 
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* ---------------- Navbar ---------------- */
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 15px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(0,0,0,0.15);
+    transition: background 0.3s, box-shadow 0.3s;
+    z-index: 1000;
+}
+
+nav.scrolled {
+    background: #362ab3;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.4);
+}
+
+nav .logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 30px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #7a8ce6;
+}
+
+/* ---------------- Hero Section Home ---------------- */
+.hero {
+    position: relative;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    overflow: hidden;
+}
+
+.hero .hero-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+    z-index: 0;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+}
+
+.hero h1 {
+    font-size: 3.8rem;
+    margin-bottom: 20px;
+    text-shadow: 0 3px 10px rgba(0,0,0,0.9);
+}
+
+.hero p {
+    font-size: 1.6rem;
+    max-width: 900px;
+    margin: auto;
+    font-weight: 300;
+}
+
+/* ---------------- Buttons ---------------- */
+.btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 15px 35px;
+    background: #5064ea;
+    color: #000000;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+    font-size: 1.1rem;
+    box-shadow: 0 6px 20px rgba(41, 60, 235, 0.4);
+}
+
+.btn:hover {
+    background: #7ab5e6;
+    color: #211f3b;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(41, 60, 235, 0.4);
+}
+
+/* ---------------- Sections (General) ---------------- */
+section {
+    padding: 100px 20px;
+    max-width: 1200px;
+    margin: auto;
+    text-align: center;
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 1s ease, transform 1s ease;
+}
+
+section.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+section h2 {
+    margin-bottom: 20px;
+    font-size: 2.8rem;
+    color: #1f13a7; 
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 700;
+    text-shadow: 
+        /*ฐานแสง*/
+        0 0 4px #868686,      
+        
+        /*แสงกลาง */
+        0 0 10px #999898,
+        
+        /*แสงฟุ้ง */
+        0 0 20px #c9c9c9,
+        
+        /*แสงฟุ้งรอบนอก */
+        0 0 30px #ffffff;
+}
+
+section .section-intro {
+    max-width: 850px;
+    margin: 0 auto 60px auto;
+    font-size: 1.2rem;
+    color: #000000;
+}
+
+/* ---------------- Card Grid ---------------- */
+.course-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+}
+
+.icon-box {
+    font-size: 3rem;
+    margin-bottom: 15px;
+    display: inline-block;
+}
+
+.card h3 {
+    color: #1f2a3b;
+    font-size: 1.6rem;
+    margin-bottom: 10px;
+    
+}
+
+/* ---------------- Course Description ---------------- */
+
+#course-description .card {
+    border-bottom: 4px solid #17439c; 
+}
+
+#course-description .icon-box {
+    color: #173d9c;
+}
+
+/* ---------------- Course Content ---------------- */
+
+#course-content .content-card {
+    border-bottom: 4px solid #7aa7e6;
+}
+
+#course-content .content-card .icon-box {
+    color: #7aa7e6;
+}
+
+.content-card .btn-more-details {
+    display: inline-block;
+    padding: 10px 20px;
+    margin-top: 20px;
+    background: #357ada;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.3s;
+}
+
+.content-card {
+    display: flex;
+    flex-direction: column; 
+    justify-content: space-between; 
+    height: 100%; 
+     align-items: center;  
+}
+
+.btn-more-details {
+    margin-top: auto; 
+    margin-top: auto;   
+    text-align: center;  
+    padding: 12px 0;
+   
+}
+
+/* ---------------- Parallax ---------------- */
+.parallax {
+    min-height: 40vh;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    color: white;
+}
+
+.parallax h1 {
+    font-size: 2.5rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #fff; 
+    text-shadow: 
+        0 0 5px #fff,
+        
+        0 0 10px #4dfffe, 
+        0 0 20px #4dfffe,
+
+        0 0 40px #007bff,
+        0 0 80px #0056b3; 
+}
+
+/* ---------------- Modal Dialog (ปรับขอบมน) ---------------- */
+.modal-dialog {
+    border: none;
+    border-radius: 20px;
+    padding: 0;
+    width: 90%;
+    max-width: 1000px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+    position: fixed; 
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    max-height: 95vh;
+    overflow-y: auto; 
+    margin: 0;
+    opacity: 1 !important;
+}
+
+.modal-dialog::backdrop {
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(5px);
+}
+
+.modal-header {
+    background: #362ab3;
+    color: white;
+    padding: 20px 30px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.modal-header h3 {
+    margin: 0;
+    font-size: 1.8rem;
+    color: white;
+}
+
+.modal-close-btn {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1.5rem;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.modal-close-btn:hover {
+    transform: scale(1.1);
+}
+
+.modal-body {
+    padding: 30px;
+    text-align: left;
+    opacity: 1 !important;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    background: #ffffff;
+}
+
+.modal-body pre,
+.modal-body code {
+    opacity: 1 !important;
+    color: #fff !important;
+    background: #272822 !important;
+    border-radius: 12px;
+}
+
+.code-text-container {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.code-block {
+    flex: 1;
+}
+
+.text-output-result {
+    flex: 1;
+    background: #eaf6ff;
+    padding: 20px;
+    border-radius: 12px;
+    border-left: 5px solid #7ad8e6;
+}
+
+.text-output-result h4 {
+    margin-top: 0;
+    color: #173d9c;
+}
+
+.code-output-text {
+    font-family: 'Consolas', monospace;
+    font-size: 0.95rem;
+    color: #000;
+}
+
+.modal-body pre[class*="language-"] {
+    margin: 0;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.25);
+    overflow-x: auto;
+    background: #272822 !important; 
+}
+
+/* ---------------- Footer ---------------- */
+footer {
+    background: #2955cf;
+    color: #ffffff;
+    text-align: center;
+    padding: 25px;
+    font-size: 14px;
+}
+
+/* ---------------- Back to Top ---------------- */
+#backToTop {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background: #34a4f9;
+    color: #ffffff;
+    border: none;
+    padding: 12px 15px;
+    border-radius: 50%;
+    font-size: 20px;
+    cursor: pointer;
+    display: none;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+    transition: background 0.3s, transform 0.3s ease;
+    z-index: 999;
+}
+
+/* ---------------- Responsive ---------------- */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2.8rem;
+    }
+
+    .course-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Modal Responsive */
+    .code-text-container {
+        flex-direction: column;
+    }
+
+    .modal-dialog {
+        width: 95%;
+        margin: 10px auto;
+    }
+}
